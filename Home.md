@@ -65,6 +65,9 @@ Le dépôt GitHub est organisé en 5 répertoires principaux afin de faciliter l
 ## **5. Répartition des rôles (exemple)**
 
 etudiant-1-Anas : Base de données, API, sécurité, RGPD, serveur SMS
+
 etudiant-2-Tom : Programmation et instrumentation du locker
+
 etudiant-3-Elkarim : Site web (clients, PDF, notifications, suivi colis)
+
 etudiant-4-Alexandre : Application mobile (livreur, scan, communication)
