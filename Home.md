@@ -71,3 +71,13 @@ etudiant-2-Tom : Programmation et instrumentation du locker
 etudiant-3-Elkarim : Site web (clients, PDF, notifications, suivi colis)
 
 etudiant-4-Alexandre : Application mobile (livreur, scan, communication)
+
+## **7. Outils utilisés**
+
+* Git & GitHub (gestion de versions)
+* MySQL
+* Raspberry Pi
+* Arduino (shield SIM & Ethernet)
+* Langages : HTML, CSS, JavaScript, PHP, C#, Python (selon les modules)
+* Méthodologie de gestion de projet (Agile / Scrum ou Cycle en V)
+* MagicDraw(creation de diagrame) 
